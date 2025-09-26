@@ -1,0 +1,7 @@
+body { margin:0; font-family:'Segoe UI',sans-serif; background:linear-gradient(90deg, #5e60ce 0%, #48bfe3 100%);}
+.main-hero { text-align:center; padding-top:100px; color:#fff;}
+.btn { display:inline-block; margin:15px 10px; padding:12px 24px; background:#00b4d8; color:#fff; border:none; border-radius:8px; font-size:18px; text-decoration:none; transition:background .2s;}
+.btn:hover { background:#3a86ff;}
+.form-box {background: rgba(255,255,255,.95); width:400px; margin:30px auto; padding:32px; border-radius:12px;}
+input[type=text], input[type=password], input[type=email]{ width: 90%; font-size:18px; margin:12px 0; padding:8px; border:1px solid #ccc; border-radius:5px;}
+label{display:block; margin-top:14px;}
